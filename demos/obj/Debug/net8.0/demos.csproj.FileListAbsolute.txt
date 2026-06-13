@@ -1,0 +1,14 @@
+C:\HETIC\code\Web2\poo-c#\demos\bin\Debug\net8.0\demos.exe
+C:\HETIC\code\Web2\poo-c#\demos\bin\Debug\net8.0\demos.deps.json
+C:\HETIC\code\Web2\poo-c#\demos\bin\Debug\net8.0\demos.runtimeconfig.json
+C:\HETIC\code\Web2\poo-c#\demos\bin\Debug\net8.0\demos.dll
+C:\HETIC\code\Web2\poo-c#\demos\bin\Debug\net8.0\demos.pdb
+C:\HETIC\code\Web2\poo-c#\demos\obj\Debug\net8.0\demos.GeneratedMSBuildEditorConfig.editorconfig
+C:\HETIC\code\Web2\poo-c#\demos\obj\Debug\net8.0\demos.AssemblyInfoInputs.cache
+C:\HETIC\code\Web2\poo-c#\demos\obj\Debug\net8.0\demos.AssemblyInfo.cs
+C:\HETIC\code\Web2\poo-c#\demos\obj\Debug\net8.0\demos.csproj.CoreCompileInputs.cache
+C:\HETIC\code\Web2\poo-c#\demos\obj\Debug\net8.0\demos.dll
+C:\HETIC\code\Web2\poo-c#\demos\obj\Debug\net8.0\refint\demos.dll
+C:\HETIC\code\Web2\poo-c#\demos\obj\Debug\net8.0\demos.pdb
+C:\HETIC\code\Web2\poo-c#\demos\obj\Debug\net8.0\demos.genruntimeconfig.cache
+C:\HETIC\code\Web2\poo-c#\demos\obj\Debug\net8.0\ref\demos.dll

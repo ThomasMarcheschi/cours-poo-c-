@@ -1,0 +1,12 @@
+@using ASPNET.Models.ViewModels
+@model CarCreateVM
+
+<form asp-action="Create" method="post">
+    <input asp-for="Brand" />
+    <span asp-validation-for="Brand"></span>
+    <input asp-for="Model" />
+    <span asp-validation-for="Model"></span>
+    <input asp-for="NbSeats" />
+    <span asp-validation-for="NbSeats"></span>
+    <button type="submit">Create</button>
+</form>

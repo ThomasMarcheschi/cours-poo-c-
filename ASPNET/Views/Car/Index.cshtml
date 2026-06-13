@@ -1,0 +1,13 @@
+@model List<Car>
+
+<ul>
+    @foreach (Car c in Model)
+    {
+        <li>
+            <a asp-action="Details" asp-route-id="@c.Id">
+                @c.Model.Brand.Brand @c.Model.Model
+
+            </a>
+        </li>
+    }
+</ul>

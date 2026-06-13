@@ -1,0 +1,14 @@
+C:\HETIC\code\Web2\poo-c#\correction-voiture\bin\Debug\net8.0\correction-voiture.exe
+C:\HETIC\code\Web2\poo-c#\correction-voiture\bin\Debug\net8.0\correction-voiture.deps.json
+C:\HETIC\code\Web2\poo-c#\correction-voiture\bin\Debug\net8.0\correction-voiture.runtimeconfig.json
+C:\HETIC\code\Web2\poo-c#\correction-voiture\bin\Debug\net8.0\correction-voiture.dll
+C:\HETIC\code\Web2\poo-c#\correction-voiture\bin\Debug\net8.0\correction-voiture.pdb
+C:\HETIC\code\Web2\poo-c#\correction-voiture\obj\Debug\net8.0\correction-voiture.GeneratedMSBuildEditorConfig.editorconfig
+C:\HETIC\code\Web2\poo-c#\correction-voiture\obj\Debug\net8.0\correction-voiture.AssemblyInfoInputs.cache
+C:\HETIC\code\Web2\poo-c#\correction-voiture\obj\Debug\net8.0\correction-voiture.AssemblyInfo.cs
+C:\HETIC\code\Web2\poo-c#\correction-voiture\obj\Debug\net8.0\correction-voiture.csproj.CoreCompileInputs.cache
+C:\HETIC\code\Web2\poo-c#\correction-voiture\obj\Debug\net8.0\correction-voiture.dll
+C:\HETIC\code\Web2\poo-c#\correction-voiture\obj\Debug\net8.0\refint\correction-voiture.dll
+C:\HETIC\code\Web2\poo-c#\correction-voiture\obj\Debug\net8.0\correction-voiture.pdb
+C:\HETIC\code\Web2\poo-c#\correction-voiture\obj\Debug\net8.0\correction-voiture.genruntimeconfig.cache
+C:\HETIC\code\Web2\poo-c#\correction-voiture\obj\Debug\net8.0\ref\correction-voiture.dll

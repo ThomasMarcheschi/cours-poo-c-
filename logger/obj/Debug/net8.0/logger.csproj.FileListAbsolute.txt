@@ -1,0 +1,14 @@
+C:\HETIC\code\Web2\poo-c#\logger\bin\Debug\net8.0\logger.exe
+C:\HETIC\code\Web2\poo-c#\logger\bin\Debug\net8.0\logger.deps.json
+C:\HETIC\code\Web2\poo-c#\logger\bin\Debug\net8.0\logger.runtimeconfig.json
+C:\HETIC\code\Web2\poo-c#\logger\bin\Debug\net8.0\logger.dll
+C:\HETIC\code\Web2\poo-c#\logger\bin\Debug\net8.0\logger.pdb
+C:\HETIC\code\Web2\poo-c#\logger\obj\Debug\net8.0\logger.GeneratedMSBuildEditorConfig.editorconfig
+C:\HETIC\code\Web2\poo-c#\logger\obj\Debug\net8.0\logger.AssemblyInfoInputs.cache
+C:\HETIC\code\Web2\poo-c#\logger\obj\Debug\net8.0\logger.AssemblyInfo.cs
+C:\HETIC\code\Web2\poo-c#\logger\obj\Debug\net8.0\logger.csproj.CoreCompileInputs.cache
+C:\HETIC\code\Web2\poo-c#\logger\obj\Debug\net8.0\logger.dll
+C:\HETIC\code\Web2\poo-c#\logger\obj\Debug\net8.0\refint\logger.dll
+C:\HETIC\code\Web2\poo-c#\logger\obj\Debug\net8.0\logger.pdb
+C:\HETIC\code\Web2\poo-c#\logger\obj\Debug\net8.0\logger.genruntimeconfig.cache
+C:\HETIC\code\Web2\poo-c#\logger\obj\Debug\net8.0\ref\logger.dll
